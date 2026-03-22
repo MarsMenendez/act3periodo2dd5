@@ -1,0 +1,63 @@
+h1 {
+font-size: 5vw;
+background-image: url("../S3/tech.jpg");
+border-style:double;
+color: aliceblue;
+padding: 30px;
+text-align: center;
+margin: 5px;
+
+/* TEXT CSS */
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 2px 2px 5px black;
+
+/* FONT CSS */
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+
+p {
+font-size: 1vw;
+background-color: rgb(196, 248, 255);
+border-style: dotted;
+color: rgb(27, 18, 148);
+text-align: center;
+margin: 5px;
+line-height: 20px;
+padding: 25px;
+
+/* TEXT CSS */
+    text-indent: 30px;
+    word-spacing: 5px;
+    letter-spacing: 1px;
+
+/* FONT CSS */
+  font-family: "Glass Antiqua", cursive;
+  font-weight: 400;
+  font-style: normal;
+
+}
+
+h2 {
+font-size: 2vw;
+background-color: rgb(57, 51, 145);
+border-style:groove ;
+color: rgb(181, 240, 255);
+text-align: center;
+margin-left: 39vw;
+line-height: 50px;
+padding: 5px;
+width: 400px;
+
+/* TEXT CSS */
+    text-decoration: underline;
+    text-transform: capitalize;
+
+    /* FONT CSS */
+  font-family: "Ms Madi", cursive;
+  font-weight: 400;
+  font-style: normal;
+
+}
